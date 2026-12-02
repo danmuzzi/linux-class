@@ -4,4 +4,4 @@
 I love **Linux Class**
 I also love _Web Class_
 I rather love **_Blockchain Class_**
-### <font color="red"> Final Exam: December 12312312313123th, 2024</fot>
+### <font color="red"> Final Exam: December 1th, 2024</fot>
